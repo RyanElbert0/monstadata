@@ -1,48 +1,26 @@
-{
-  "manga_id": "M-DRG-001",
-  "title": "A Dragonslayer’s Peerless Regression",
-  "alternative_title": [
-    "Return of the Peerless Dragonslayer",
-    "Gwangryongui Jeoldaeja",
-    "광룡의 절대자"
-  ],
-  "status": "Ongoing",
-  "author": "Yuin",
-  "artist": "Gimgyeol",
-  "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Regression"
-  ],
-  "type": "Manhwa",
-  "release_year": 2024,
-  "rating": 4.85,
-  "synopsis": "Setelah bertarung mati-matian melawan Raja Naga, manusia terakhir yang tersisa, 'Kael', akhirnya menemui ajalnya. Namun, alih-alih beristirahat dengan tenang, ia mendapati dirinya kembali ke masa lalu saat ia masih menjadi rekrutan akademi. Dengan ingatan masa depan dan pengalaman pertempuran melawan naga, ia bertekad untuk mengubah takdir umat manusia dan membantai ras naga sekali lagi.",
-  "cover_url": "https://raw.githubusercontent.com/monstacomic-assets/covers/main/a-dragonslayers-peerless-regression.jpg",
-  "chapters": [
-    {
-      "chapter_number": 1,
-      "chapter_title": "The End and The Beginning",
-      "cbz_file_url": "https://raw.githubusercontent.com/monstacomic-assets/ch-storage/main/A-Dragonslayer/ch-001.cbz",
-      "image_links": [
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-001/01.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-001/02.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-001/03.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-001/04.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-001/05.jpg"
-      ]
-    },
-    {
-      "chapter_number": 2,
-      "chapter_title": "The Academy's Weakest",
-      "cbz_file_url": "https://raw.githubusercontent.com/monstacomic-assets/ch-storage/main/A-Dragonslayer/ch-002.cbz",
-      "image_links": [
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-002/01.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-002/02.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-002/03.jpg",
-        "https://raw.githubusercontent.com/monstacomic-assets/img-storage/main/A-Dragonslayer/ch-002/04.jpg"
-      ]
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "title": "Children of the Rune",
+    "cover": "https://placehold.co/300x450/121024/00f3ff?text=Children%20of%20the",
+    "cbz_url": "https://raw.githubusercontent.com/RyanElbert0/monstadata/main/action/Children%20of%20the%20Rune.cbz",
+    "path": "action/Children of the Rune.cbz",
+    "folder": "action"
+  },
+  {
+    "id": 2,
+    "title": "Chronicles Of The Martial God s Return",
+    "cover": "https://placehold.co/300x450/121024/00f3ff?text=Chronicles%20Of%20T",
+    "cbz_url": "https://raw.githubusercontent.com/RyanElbert0/monstadata/main/komedi/Chronicles%20Of%20The%20Martial%20God_s%20Return.cbz",
+    "path": "komedi/Chronicles Of The Martial God_s Return.cbz",
+    "folder": "komedi"
+  },
+  {
+    "id": 3,
+    "title": "I Am the Fated Villain",
+    "cover": "https://placehold.co/300x450/121024/00f3ff?text=I%20Am%20the%20Fated%20",
+    "cbz_url": "https://raw.githubusercontent.com/RyanElbert0/monstadata/main/romance/I%20Am%20the%20Fated%20Villain.cbz",
+    "path": "romance/I Am the Fated Villain.cbz",
+    "folder": "romance"
+  }
+]
