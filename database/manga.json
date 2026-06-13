@@ -22,5 +22,13 @@
     "cbz_url": "https://raw.githubusercontent.com/RyanElbert0/monstadata/main/romance/I%20Am%20the%20Fated%20Villain.cbz",
     "path": "romance/I Am the Fated Villain.cbz",
     "folder": "romance"
+  },
+  {
+    "id": 4,
+    "title": "The S Classes That I Raised",
+    "cover": "https://placehold.co/300x450/121024/00f3ff?text=The%20S%20Classes%20T",
+    "cbz_url": "https://raw.githubusercontent.com/RyanElbert0/monstadata/main/action/The%20S-Classes%20That%20I%20Raised.cbz",
+    "path": "action/The S-Classes That I Raised.cbz",
+    "folder": "action"
   }
 ]
